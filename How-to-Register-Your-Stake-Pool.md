@@ -36,7 +36,7 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
     ```
     </details>
 
-## Step 2: Get your reward credentials (`owner.pub`, `owner.prv`, `owner.addr`)
+## Step 2: Get your reward credentials
 
 #### Option A: deriving your key from your mnemonic
 
@@ -159,7 +159,7 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   ```
 
 
-## Step 4: Generate your pools credentials (`kes.prv`, `kes.pub`, `vrf.prv`, `vrf.pub`)
+## Step 4: Generate your pools credentials
 
 - Generate your KES/VRF key pair
 
@@ -170,7 +170,7 @@ $ jcli key generate --type=Curve25519_2HashDH > vrf.prv
 $ jcli key to-public < vrf.prv > vrf.pub
 ```
 
-## Step 5: Generate your registration certificate (`stake-pool-registration.cert`)
+## Step 5: Generate your registration certificate
 
 - Choose carefully values for `--tax-limit`, `--tax-ratio` and `--tax-fixed`. Their semantic is defined as:
 
@@ -213,9 +213,9 @@ $ jcli certificate new stake-pool-registration \
 > jcli certificate get-stake-pool-id < stake-pool-registration.cert
 > ```
 
-## Step 6: Prepare your transaction (`owner.witness`, `transaction.bin`)
+## Step 6: Prepare your transaction
 
-- Make sure your transaction from [Step 3](#step-3) has been accepted.
+- Make sure your transaction from [Step 3](#step-3-fund-your-account) has been inserted into the ledger.
 
 - Prepare a transaction to carry your registration certificate using `jcli`
 
