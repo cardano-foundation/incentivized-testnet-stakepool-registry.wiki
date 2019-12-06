@@ -1,4 +1,5 @@
-# Step-By-Step Guides
+# Step-By-Step Guides (Linux / Mac OS)
 
-- [How to Register Your Stake Pool (Linux / Mac OS)](#how-to-register-stake-pool)
-- [How to Register Your Owner Metadata (Linux / Mac OS)](#how-to-register-owner-metadata)
+- [[How to Register Your Stake Pool|How to Register Your Stake Pool]]
+- [[How to Register Your Owner Metadata|How to Register Your Owner Metadata]]
+- [[TODO: How to migrate a Byron wallet using the command-line]]
