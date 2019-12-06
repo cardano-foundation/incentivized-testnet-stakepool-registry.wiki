@@ -348,4 +348,4 @@ PLEDGE_AMOUNT=5003000000
 }
 ```
 
-See Also: https://hydra.iohk.io/build/1456164/download/1/index.html
+See also: https://hydra.iohk.io/build/1456164/download/1/index.html
