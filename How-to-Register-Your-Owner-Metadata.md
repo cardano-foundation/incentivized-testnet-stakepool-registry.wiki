@@ -19,7 +19,7 @@ $ git remote add submission git@github.com:<your-github-username>/incentivized-t
 > Make sure to derive your owner public key from your mnemonic sentence using `cardano-wallet` as described in , **Option A**. 
 
 
-## Step 3: Create a minimal JSON file (`ed25519_pk1qpp...ru55mx.json`)
+## Step 3: Create a minimal JSON file
 
 ```json
 {
@@ -35,7 +35,7 @@ $ git remote add submission git@github.com:<your-github-username>/incentivized-t
 
 > :question: The `pledge_address` can be any valid address you own. However, we recommend using the _account address_ corresponding to your Daedalus or Yoroi assigned reward account. This account may also be used to fund your registration certificate for your stake pool.
 
-## Step 4: Sign it using your owner private key)
+## Step 4: Sign it using your owner private key
 
 ```
 $ jcli key sign \
