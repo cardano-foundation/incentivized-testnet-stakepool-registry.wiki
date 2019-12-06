@@ -1,5 +1,3 @@
-# How to Register a Stake Pool (Linux / Mac OS)
-
 ## Pre-Requisites
 
 - Install `jormungandr` & `jcli` (see <https://github.com/input-output-hk/jormungandr>)
