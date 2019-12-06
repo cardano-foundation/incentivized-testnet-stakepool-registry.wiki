@@ -23,7 +23,7 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   - <details><summary>Using <code>jormungandr</code></summary>
 
     ```
-    TODO
+    $ jormungandr --genesis-block-hash $GENESIS_HASH --config config.yaml
     ```
     </details>
 
