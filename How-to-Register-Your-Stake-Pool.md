@@ -278,7 +278,7 @@ $ jcli rest v0 message logs --host http://127.0.0.1:3100/api
 #### Protocol Parameters
 
 ```bash
-GENESIS_HASH=c8a1b4b8cd3b6a6c39adba11f62c34230b37b388f5a8edfe8cd73e7b8f811f48
+GENESIS_HASH=65a9b15f82619fffd5a7571fdbf973a18480e9acf1d2fddeb606ebb53ecca839
 FEE_CONSTANT=200000
 FEE_COEFFICIENT=100000
 FEE_POOL_REGISTRATION=500000000
@@ -348,4 +348,4 @@ PLEDGE_AMOUNT=5003000000
 }
 ```
 
-See also: https://hydra.iohk.io/build/1456164/download/1/index.html
+See also: https://hydra.iohk.io/job/Cardano/iohk-nix/jormungandr-deployment/latest-finished/download/1/index.html
