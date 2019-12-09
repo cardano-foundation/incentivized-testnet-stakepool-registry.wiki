@@ -55,6 +55,8 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
 
   Keep it safe!
   ```
+  > :warning: This command is currently only available on the development branch of `cardano-wallet` and will be made available through an imminent new release.
+  
 
   - Save it to disk 
 
