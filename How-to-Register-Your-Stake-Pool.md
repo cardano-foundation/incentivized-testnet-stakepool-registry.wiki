@@ -168,6 +168,8 @@ $ jcli key generate --type=Curve25519_2HashDH > vrf.prv
 $ jcli key to-public < vrf.prv > vrf.pub
 ```
 
+> :information_source: You may also have a look at https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html#the-primitives for more details.
+
 ## Step 5: Generate your registration certificate
 
 - Choose carefully values for `--tax-limit`, `--tax-ratio` and `--tax-fixed`. Their semantic is defined as:
@@ -187,6 +189,8 @@ $ jcli key to-public < vrf.prv > vrf.pub
     set the fixed value tax the stake pool will reserve from the reward
 ```
 
+> :information_source: You may also have a look at https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html#choosing-the-tax-parameters for more details.
+
 - Generate your pool registration certificate
 
 ```
@@ -205,7 +209,7 @@ $ jcli certificate new stake-pool-registration \
 > :information_source: Note that the `--tax-limit` is totally optional and can
 > be left out if you do not wish to impose a limit.
 
-> :information_source: From there, you can view your pool id by doing:
+> :bulb: From there, you can view your pool id by doing:
 >
 > ```
 > jcli certificate get-stake-pool-id < stake-pool-registration.cert
