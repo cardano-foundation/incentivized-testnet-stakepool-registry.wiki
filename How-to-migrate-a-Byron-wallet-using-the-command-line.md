@@ -24,6 +24,8 @@ Some of the commands below will query the wallet API directly via `cURL` because
   > `--random-port` to let the server finds an available port on the host machine. Should
   > you use a custom port, provide an additional `--port` to every command below. 
 
+  > :question: See [Protocol Parameters](#protocol-parameters) below for values of `$GENESIS_HASH`
+
 - (optional) Make sure that your server is up-and-running and, rather synced with the node
 
   ```
