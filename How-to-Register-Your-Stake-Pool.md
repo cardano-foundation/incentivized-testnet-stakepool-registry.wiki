@@ -36,8 +36,6 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
 
 ## Step 2: Get your reward credentials
 
-#### Option A: deriving your key from your mnemonic
-
 - <details><summary><strong>Option A</strong>: Using <code>cardano-wallet</code> and your mnemonic sentence</summary>
 
   - Extract your owner account private key from your mnemonic sentence:
