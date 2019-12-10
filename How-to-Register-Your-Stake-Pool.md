@@ -34,6 +34,8 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
     ```
     </details>
 
+> :question: See [Protocol Parameters](#protocol-parameters) below for values of `$GENESIS_HASH`
+
 ## Step 2: Get your reward credentials
 
 - <details><summary><strong>Option A</strong>: Using <code>cardano-wallet</code> and your mnemonic sentence</summary>
@@ -137,6 +139,8 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   }
   ```
 
+  > :information_source: `$PLEDGE_AMOUNT` can be anything but must be enough to pay for the registration fees. The remaining amount will act as an initial stake delegated to your pool.
+
   - (optional) Inspect the wallet and wait for the `"balance" > "reward"` field to match your reward account balance. You may also simply proceed with the next steps while the transaction is being inserted.
 
   ```
@@ -231,6 +235,8 @@ $ jcli transaction new | \
     --fee-pool-registration $FEE_POOL_REGISTRATION \
   > transaction.tmp
 ```
+
+> :question: See [Protocol Parameters](#protocol-parameters) below for fees values.
 
 - Create a witness for your account public key
 
