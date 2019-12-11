@@ -1,6 +1,6 @@
 ## Pre-Requisites
 
-- Install `cardano-wallet` (see <https://github.com/input-output-hk/cardano-wallet>)
+- Install `cardano-wallet` (see <https://github.com/input-output-hk/cardano-wallet>) `v2019-12-09` and greater.
 
 - Install a compatible version of `jormungandr` (see <https://github.com/input-output-hk/cardano-wallet#latest-releases>)
 
