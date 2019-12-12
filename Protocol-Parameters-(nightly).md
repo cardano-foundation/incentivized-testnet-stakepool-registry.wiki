@@ -6,7 +6,7 @@ See also: https://hydra.iohk.io/job/Cardano/iohk-nix/jormungandr-deployment/late
 GENESIS_HASH=65a9b15f82619fffd5a7571fdbf973a18480e9acf1d2fddeb606ebb53ecca839
 FEE_CONSTANT=200000
 FEE_COEFFICIENT=100000
-FEE_POOL_REGISTRATION=500000000
+FEE_POOL_REGISTRATION=400000
 ```
 
 ## `config.yaml`
