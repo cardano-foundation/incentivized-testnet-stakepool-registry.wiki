@@ -297,5 +297,5 @@ See [[Protocol Parameters (nightly)]]
 # --tax-limit not provided when creating the certificate
 TAX_RATIO="0/1"
 TAX_FIXED=0
-PLEDGE_AMOUNT=5003000000
+PLEDGE_AMOUNT=$((FEE_CONSTANT+FEE_COEFFICIENT+FEE_POOL_REGISTRATION))=700000
 ```
