@@ -65,6 +65,8 @@ Some of the commands below will query the wallet API directly via `cURL` because
     ]}' 
   { ..., "id": "aa129a07d1ce083e67597348f1788747a034686e", ... }
   ```
+ 
+  > :question: Your passphrase above doesn't need to be identical to the passphrase you used when initially creating your wallet with Daedalus. The passphrase is only used to encrypt the resulting root private key but does not affect the seed generation from the mnemonic sentence.
 
 - Retain the value associated with the `"id"` field from the response to the previous command.
 
