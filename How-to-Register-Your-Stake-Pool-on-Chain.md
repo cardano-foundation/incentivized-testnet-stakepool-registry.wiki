@@ -2,7 +2,7 @@
 
 - Install `jormungandr` & `jcli` (see <https://github.com/input-output-hk/jormungandr>)
 
-_optional: if you want to be able to track your rewards from Daedalus/Yoroi and derive your owner public key from your mnemonic_ 
+_optional: if you want to be able to track your rewards from Daedalus/Yoroi and derive your owner public key from your mnemonic_
 
 - Install `cardano-wallet` (see <https://github.com/input-output-hk/cardano-wallet>)
 
@@ -28,9 +28,15 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
     </details>
 
   - <details><summary>Using <code>nix</code></summary>
-      
+
     ```
-    TODO
+    git clone https://github.com/input-output-hk/jormungandr-nix
+    cd jormungandr-nix
+    nix-shell --arg customConfig '{ enableWallet = true; }'
+    run-jormungandr
+
+    note: this same nix-shell command can be used to get cardano-wallet-jormungandr in PATH
+
     ```
     </details>
 
@@ -43,11 +49,11 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   - Extract your owner account private key from your mnemonic sentence:
 
   ```
-  $ cardano-wallet mnemonic reward-credentials 
+  $ cardano-wallet mnemonic reward-credentials
   Please enter your 15-word mnemonic sentence: perfect canvas ...
 
   (Enter a blank line if you didn't use a second factor.)
-  Please enter your 9–12 word mnemonic second factor: 
+  Please enter your 9–12 word mnemonic second factor:
 
   Here's your reward account private key:
 
@@ -56,9 +62,9 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   Keep it safe!
   ```
   > :warning: This command is currently only available on the development branch of `cardano-wallet` and will be made available through an imminent new release.
-  
 
-  - Save it to disk 
+
+  - Save it to disk
 
   ```
   $ echo ed25519e_sk17zph7f___wrwlv2 > owner.prv
@@ -93,7 +99,7 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   ```
   </details>
 
-## Step 3: Fund your account 
+## Step 3: Fund your account
 
 - <details><summary><strong>Option A</strong>: Using Daedalus</summary>
 
@@ -104,7 +110,7 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   addr1.....
   ```
 
-  - (optional) At this stage, you can either wait for the transaction to be inserted and your _reward balance_ updated in Daedalus (or the `cardano-wallet` web server). Or, you may proceed with `Step 4` and `Step 5` in the meantime. 
+  - (optional) At this stage, you can either wait for the transaction to be inserted and your _reward balance_ updated in Daedalus (or the `cardano-wallet` web server). Or, you may proceed with `Step 4` and `Step 5` in the meantime.
   </details>
 
 - <details><summary><strong>Option B</strong>: Using <code>cardano-wallet</code></summary>
@@ -112,11 +118,11 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   - Start by creating a wallet using your mnemonic sentence
 
   ```
-  $ cardano-wallet wallet create MyWallet 
+  $ cardano-wallet wallet create MyWallet
   Please enter a 15–24 word mnemonic sentence: perfect canvas ...
 
   (Enter a blank line if you didn't use a second factor.)
-  Please enter your 9–12 word mnemonic second factor: 
+  Please enter your 9–12 word mnemonic second factor:
 
   Please enter a passphrase: **********
   Enter the passphrase a second time: **********
@@ -160,6 +166,8 @@ _optional: if you want to be able to track your rewards from Daedalus/Yoroi and 
   }
   ```
 
+Skip to [nix instructions](#Nix-Pool-Creation) if you're using nix.
+
 
 ## Step 4: Generate your pools credentials
 
@@ -179,17 +187,17 @@ $ jcli key to-public < vrf.prv > vrf.pub
 - Choose carefully values for `--tax-limit`, `--tax-ratio` and `--tax-fixed`. Their semantic is defined as:
 
 ```
---tax-limit <TAX_LIMIT>                   
+--tax-limit <TAX_LIMIT>
     The maximum tax value the stake pool will take.
     This will set the maximum the stake pool value will reserve for themselves.
     Including both the `--tax-fixed` and the `--tax-ratio`.
 
---tax-ratio <TAX_RATIO>                   
+--tax-ratio <TAX_RATIO>
     The percentage take of the stake pool.
-    Once the `tax-fixed` has been take, this is the percentage the stake pool will take for themselves. 
+    Once the `tax-fixed` has been take, this is the percentage the stake pool will take for themselves.
     [default: 0/1]
 
---tax-fixed <TAX_VALUE>                   
+--tax-fixed <TAX_VALUE>
     set the fixed value tax the stake pool will reserve from the reward
 ```
 
@@ -265,7 +273,7 @@ $ jcli transaction add-witness owner.witness < transaction.tmp \
 - Make sure you have Jörmungandr running and the rest API enabled. We'll assume the
   default port present in the configuration from the annex: tcp/3100.
 
-- Submit your transaction 
+- Submit your transaction
 
 ```
 $ jcli rest v0 message post \
@@ -277,6 +285,25 @@ $ jcli rest v0 message post \
 
 ```
 $ jcli rest v0 message logs --host http://127.0.0.1:3100/api
+```
+
+## Nix Pool Creation
+
+In nix-shell as shown above when starting jormungandr:
+
+```
+create-stake-pool -h (shows help)
+example: create-stake-pool -t 100000000 -r "4/10" -l 1000000000000 -t TIKR -n "Pool Name" -u "https://example.com"
+
+note: the json and sig files in ./state-jormungandr-itn_rewards_v1 are what need uploaded to stake pool registry
+
+send-pool-registration -h (shows help)
+example: send-pool-registration -s owner.prv -c ./state-jormungandr-legacy/POOL.cert
+
+delegate-stake -h (shows help)
+delegate-stake -s owner.prv -p 0000000000000000000000000000000000000000000000000000000000000000
+
+send-delegation -s owner.prv ./state-jormungandr-itn_rewards_v1/stake_delegation.cert
 ```
 
 ## Step 8: Register your metadata
