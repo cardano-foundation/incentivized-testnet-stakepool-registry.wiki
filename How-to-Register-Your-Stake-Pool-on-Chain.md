@@ -314,7 +314,7 @@ send-delegation -s owner.prv ./state-jormungandr-itn_rewards_v1/stake_delegation
 
 #### Protocol Parameters
 
-See [Protocol Parameters](https://hydra.iohk.io/job/Cardano/iohk-nix/jormungandr-deployment/latest-finished/download/1/index.html)
+See [[Protocol Parameters]]
 
 #### Example Pool Configuration
 
