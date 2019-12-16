@@ -174,4 +174,4 @@ Some of the commands below will query the wallet API directly via `cURL` because
 
 #### Protocol Parameters
 
-See [Protocol Parameters](https://hydra.iohk.io/job/Cardano/iohk-nix/jormungandr-deployment/latest-finished/download/1/index.html)
+See [[Protocol Parameters]]
