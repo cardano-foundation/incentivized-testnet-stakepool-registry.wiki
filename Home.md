@@ -5,7 +5,7 @@
 - [[How to migrate a Byron wallet using the command-line]]
 
 # FAQ
-- [[Why is my pool listed twice or thrice in Daedalus?]] 
+- [[Why is my pool listed multiple times in Daedalus?]] 
 
 # Annex
 
