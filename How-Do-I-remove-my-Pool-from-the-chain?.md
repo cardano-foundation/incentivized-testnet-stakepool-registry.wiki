@@ -1,5 +1,5 @@
 The Foundation cannot 'retire' a pool once deployed, **only the pool owner can**.
-Pool operators might falsely believe they can retire their pool by removin their metadata from the registry, but the Pool REGISTRATION is recorded on the blockchain (the registry holds pool owners' metadata).
+Pool operators might falsely believe they can retire their pool by removing their metadata from the registry, but the Pool REGISTRATION is recorded on the blockchain (the registry holds pool owners' metadata).
 
 Pool retirement therefore requires an **explicit retirement certificate** to be submitted on chain (through jcli / Not yet supported) 
 Meanwhile if no one delegates to a pool, it won't be elected as a slot leader and should become less and less attractive to stakers.
