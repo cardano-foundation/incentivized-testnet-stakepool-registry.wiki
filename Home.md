@@ -7,7 +7,7 @@
 # FAQ
 - [["Why hasn't my PR been merged yet?"]]
 - [["How Do I remove my Pool from the chain?"]]
-- [[How do I update / delete my metadata in the registry?]] 
+- [["How do I delete or update my Pool metadata?"]] 
 - [[Why is my pool listed multiple times in Daedalus?]] 
 
 # Annex
