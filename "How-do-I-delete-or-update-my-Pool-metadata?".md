@@ -1,15 +1,15 @@
 Removing metadata from the registry is an ad-hoc process. If this was allowed without verification, anyone could delete anyone's metadata. 
 
-Therefore, there are two cases:
 
-# I need to update my metadata and my private/public owner keys are the same. 
+
+## I need to update my metadata and my private/public owner keys are the same. 
 
 In this case, the procedure is the same as for registering new metadata:
 - Update your JSON file
 - Produce a new signature that will replace the existing one 
 - Submit a pull request
 
-# I need to register different private/public owner keys but I want to keep the same ticker.
+## I need to register different private/public owner keys but I want to keep the same ticker.
 
 Here, you must make **two** pull requests:
 
