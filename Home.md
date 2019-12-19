@@ -1,6 +1,6 @@
 # Step-By-Step Guides (Linux / Mac OS)
 
-- [[How to register your stake pool on-chain]]
+- [[How to register your stake pool on the chain]]
 - [[How to register your owner metadata]]
 - [[How to migrate a Byron wallet using the command-line]]
 
