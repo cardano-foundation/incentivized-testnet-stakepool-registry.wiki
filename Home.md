@@ -4,7 +4,7 @@
 - [[How to register your owner metadata]]
 - [[How to migrate a Byron wallet using the command-line]]
 
-# FAQ
+# Frequently Asked Questions
 - [[Why hasn't my pull request (PR) been merged yet?]]
 - [[How do I remove my pool from the chain?]]
 - [[How do I delete or update my pool metadata?]] 
