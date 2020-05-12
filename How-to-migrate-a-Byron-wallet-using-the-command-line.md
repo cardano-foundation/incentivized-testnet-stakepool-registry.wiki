@@ -53,10 +53,11 @@ Some of the commands below will query the wallet API directly via `cURL` because
 - Restore your Byron wallet using your 12-word mnemonic sentence:
 
   ```
-  $ curl -X POST http://localhost:8090/v2/byron-wallets/random \
+  $ curl -X POST http://localhost:8090/v2/byron-wallets \
     -H "Content-Type: application/json" \
     -d '{
       "name": "MyByronWallet",
+      "style": "random",
       "passphrase": "MySecurePassphrase",
       "mnemonic_sentence": [
         "survey",
